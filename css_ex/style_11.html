@@ -1,0 +1,201 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Online Shopping Website</title>
+
+    <style>
+
+        body {
+            margin: 0;
+            font-family: Arial;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+
+        /* Navigation Bar */
+
+        .navbar {
+            background-color: #232f3e;
+            color: white;
+            padding: 20px 40px;
+
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 28px;
+            font-weight: bold;
+            color: orange;
+        }
+
+        .navbar a {
+            color: white;
+            text-decoration: none;
+            margin: 10px;
+        }
+
+        /* Heading */
+
+        .heading {
+            text-align: center;
+            padding: 20px;
+        }
+
+        /* Product Section */
+
+        .products {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+            padding: 20px;
+        }
+
+        .product {
+            background-color: white;
+            width: 230px;
+            padding: 15px;
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: 0 3px 8px gray;
+        }
+
+        .product img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        .product h3 {
+            color: #232f3e;
+        }
+
+        .price {
+            color: green;
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+        .product button {
+            background-color: orange;
+            color: black;
+            border: none;
+            padding: 12px 20px;
+            border-radius: 5px;
+            font-size: 15px;
+            cursor: pointer;
+        }
+
+        .product button:hover {
+            background-color: darkorange;
+        }
+
+        /* Footer */
+
+        footer {
+            background-color: #232f3e;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <div class="navbar">
+
+        <div class="logo">SHOP EASY</div>
+
+        <div>
+            <a href="#">Home</a>
+            <a href="#">Products</a>
+            <a href="#">Offers</a>
+            <a href="#">Contact</a>
+        </div>
+
+    </div>
+
+    <div class="heading">
+
+        <h1>Our Products</h1>
+
+        <p>Explore Our Latest Collection</p>
+
+    </div>
+
+    <div class="products">
+
+        <div class="product">
+
+            <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e">
+
+            <h3>Headphones</h3>
+
+            <p>Wireless Bluetooth Headphones</p>
+
+            <p class="price">₹1,999</p>
+
+            <button>Add to Cart</button>
+
+        </div>
+
+        <div class="product">
+
+            <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30">
+
+            <h3>Smart Watch</h3>
+
+            <p>Modern Digital Smart Watch</p>
+
+            <p class="price">₹2,499</p>
+
+            <button>Add to Cart</button>
+
+        </div>
+
+        <div class="product">
+
+            <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff">
+
+            <h3>Sports Shoes</h3>
+
+            <p>Comfortable Running Shoes</p>
+
+            <p class="price">₹1,499</p>
+
+            <button>Add to Cart</button>
+
+        </div>
+
+        <div class="product">
+
+            <img src="https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f">
+
+            <h3>Camera</h3>
+
+            <p>Professional Digital Camera</p>
+
+            <p class="price">₹4,999</p>
+
+            <button>Add to Cart</button>
+
+        </div>
+
+    </div>
+
+    <footer>
+
+        <p>© 2026 Shop Easy</p>
+
+        <p>Online Shopping Made Easy</p>
+
+    </footer>
+
+</body>
+</html>
