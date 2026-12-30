@@ -1,0 +1,128 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Responsive Navigation Bar</title>
+
+    <style>
+
+        body {
+            margin: 0;
+            font-family: Arial;
+            background-color: #f5f5f5;
+        }
+
+        /* Navigation Bar */
+
+        .navbar {
+            background-color: #263238;
+            padding: 20px 40px;
+
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            color: orange;
+            font-size: 28px;
+            font-weight: bold;
+        }
+
+        .menu {
+            display: flex;
+            gap: 25px;
+        }
+
+        .menu a {
+            color: white;
+            text-decoration: none;
+            font-size: 18px;
+        }
+
+        .menu a:hover {
+            color: orange;
+        }
+
+        /* Main Section */
+
+        .content {
+            text-align: center;
+            padding: 100px 20px;
+        }
+
+        .content h1 {
+            color: #263238;
+            font-size: 40px;
+        }
+
+        .content p {
+            font-size: 20px;
+            color: gray;
+        }
+
+        .content button {
+            background-color: orange;
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            font-size: 18px;
+            border-radius: 5px;
+        }
+
+        /* Responsive Design */
+
+        @media (max-width: 600px) {
+
+            .navbar {
+                flex-direction: column;
+                gap: 20px;
+            }
+
+            .menu {
+                flex-direction: column;
+                align-items: center;
+                gap: 15px;
+            }
+
+            .content h1 {
+                font-size: 28px;
+            }
+
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <div class="navbar">
+
+        <div class="logo">MY WEBSITE</div>
+
+        <div class="menu">
+
+            <a href="#">Home</a>
+
+            <a href="#">About</a>
+
+            <a href="#">Services</a>
+
+            <a href="#">Contact</a>
+
+        </div>
+
+    </div>
+
+    <div class="content">
+
+        <h1>Welcome to My Website</h1>
+
+        <p>Learn HTML and CSS with simple examples.</p>
+
+        <button>Explore More</button>
+
+    </div>
+
+</body>
+</html>
