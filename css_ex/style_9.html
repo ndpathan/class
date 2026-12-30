@@ -1,0 +1,201 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Education Website</title>
+
+    <style>
+
+        body {
+            margin: 0;
+            font-family: Arial;
+            background-color: #f4f8fb;
+            color: #333;
+        }
+
+        /* Navigation Bar */
+
+        .navbar {
+            background-color: #123456;
+            color: white;
+            padding: 20px 40px;
+
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 28px;
+            font-weight: bold;
+            color: orange;
+        }
+
+        .navbar a {
+            color: white;
+            text-decoration: none;
+            margin: 10px;
+        }
+
+        .navbar a:hover {
+            color: orange;
+        }
+
+        /* Hero Section */
+
+        .hero {
+            height: 350px;
+
+            background-image: linear-gradient(
+                rgba(0,0,0,0.5),
+                rgba(0,0,0,0.5)
+            ),
+            url("https://images.unsplash.com/photo-1523050854058-8df90110c9f1");
+
+            background-size: cover;
+            background-position: center;
+
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+
+            color: white;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 45px;
+        }
+
+        .hero p {
+            font-size: 20px;
+        }
+
+        .hero button {
+            background-color: orange;
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            font-size: 16px;
+            border-radius: 5px;
+        }
+
+        /* Courses Section */
+
+        .courses {
+            padding: 30px;
+            text-align: center;
+        }
+
+        .course-list {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            flex-wrap: wrap;
+        }
+
+        .course {
+            background-color: white;
+            width: 250px;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px gray;
+        }
+
+        .course img {
+            width: 100%;
+            height: 160px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        .course h3 {
+            color: #123456;
+        }
+
+        .course button {
+            background-color: #123456;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+        }
+
+        /* Footer */
+
+        footer {
+            background-color: #123456;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <div class="navbar">
+
+        <div class="logo">EDU WORLD</div>
+
+        <div>
+            <a href="#">Home</a>
+            <a href="#">Courses</a>
+            <a href="#">About</a>
+            <a href="#">Contact</a>
+        </div>
+
+    </div>
+
+    <div class="hero">
+
+        <h1>Learn Today, Lead Tomorrow</h1>
+
+        <p>Build Your Future With Quality Education</p>
+
+        <button>Explore Courses</button>
+
+    </div>
+
+    <div class="courses">
+
+        <h1>Our Popular Courses</h1>
+
+        <div class="course-list">
+
+            <div class="course">
+                <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3">
+                <h3>Web Development</h3>
+                <p>Learn HTML, CSS and JavaScript.</p>
+                <button>Learn More</button>
+            </div>
+
+            <div class="course">
+                <img src="https://images.unsplash.com/photo-1518770660439-4636190af475">
+                <h3>Computer Science</h3>
+                <p>Learn computer and programming concepts.</p>
+                <button>Learn More</button>
+            </div>
+
+            <div class="course">
+                <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71">
+                <h3>Data Science</h3>
+                <p>Learn data analysis and technology.</p>
+                <button>Learn More</button>
+            </div>
+
+        </div>
+
+    </div>
+
+    <footer>
+
+        <p>© 2026 Edu World</p>
+        <p>Contact: 9876543210</p>
+
+    </footer>
+
+</body>
+</html>
