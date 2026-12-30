@@ -1,0 +1,229 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Restaurant Website</title>
+
+    <style>
+
+        body {
+            margin: 0;
+            font-family: Arial;
+            background-color: #fff8f0;
+            color: #333;
+        }
+
+        /* Navigation Bar */
+
+        .navbar {
+            background-color: #4e342e;
+            color: white;
+            padding: 20px 40px;
+
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 28px;
+            font-weight: bold;
+            color: orange;
+        }
+
+        .navbar a {
+            color: white;
+            text-decoration: none;
+            margin: 10px;
+        }
+
+        .navbar a:hover {
+            color: orange;
+        }
+
+        /* Hero Section */
+
+        .hero {
+            height: 400px;
+
+            background-image: linear-gradient(
+                rgba(0,0,0,0.5),
+                rgba(0,0,0,0.5)
+            ),
+            url("https://images.unsplash.com/photo-1517248135467-4c7edcad34c4");
+
+            background-size: cover;
+            background-position: center;
+
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+
+            color: white;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 45px;
+        }
+
+        .hero p {
+            font-size: 20px;
+        }
+
+        .hero button {
+            background-color: orange;
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            font-size: 16px;
+            border-radius: 5px;
+        }
+
+        /* Menu Section */
+
+        .menu {
+            padding: 30px;
+            text-align: center;
+        }
+
+        .food-list {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            flex-wrap: wrap;
+        }
+
+        .food {
+            background-color: white;
+            width: 250px;
+            padding: 15px;
+            border-radius: 10px;
+            box-shadow: 0 3px 8px gray;
+        }
+
+        .food img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        .food h3 {
+            color: #4e342e;
+        }
+
+        .price {
+            color: green;
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+        .food button {
+            background-color: #4e342e;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+        }
+
+        /* Footer */
+
+        footer {
+            background-color: #4e342e;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <div class="navbar">
+
+        <div class="logo">FOOD PARADISE</div>
+
+        <div>
+            <a href="#">Home</a>
+            <a href="#">Menu</a>
+            <a href="#">About</a>
+            <a href="#">Contact</a>
+        </div>
+
+    </div>
+
+    <div class="hero">
+
+        <h1>Welcome to Food Paradise</h1>
+
+        <p>Delicious Food, Amazing Taste</p>
+
+        <button>Explore Menu</button>
+
+    </div>
+
+    <div class="menu">
+
+        <h1>Our Special Menu</h1>
+
+        <div class="food-list">
+
+            <div class="food">
+
+                <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd">
+
+                <h3>Cheese Burger</h3>
+
+                <p>Fresh and delicious burger.</p>
+
+                <p class="price">₹199</p>
+
+                <button>Order Now</button>
+
+            </div>
+
+            <div class="food">
+
+                <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591">
+
+                <h3>Pizza</h3>
+
+                <p>Cheesy and tasty pizza.</p>
+
+                <p class="price">₹299</p>
+
+                <button>Order Now</button>
+
+            </div>
+
+            <div class="food">
+
+                <img src="https://images.unsplash.com/photo-1569718212165-3a8278d5f624">
+
+                <h3>Noodles</h3>
+
+                <p>Hot and spicy noodles.</p>
+
+                <p class="price">₹149</p>
+
+                <button>Order Now</button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <footer>
+
+        <p>© 2026 Food Paradise Restaurant</p>
+
+        <p>Contact: 9876543210</p>
+
+    </footer>
+
+</body>
+</html>
