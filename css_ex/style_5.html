@@ -1,0 +1,175 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Beauty Parlour</title>
+
+    <style>
+
+        body {
+            margin: 0;
+            font-family: Arial;
+            background-color: #fff0f5;
+            color: #333;
+        }
+
+        /* Navigation Bar */
+
+        .navbar {
+            background-color: #8e4565;
+            padding: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            color: white;
+            font-size: 28px;
+            font-weight: bold;
+        }
+
+        .navbar a {
+            color: white;
+            text-decoration: none;
+            margin: 10px;
+        }
+
+        /* Hero Section */
+
+        .hero {
+            height: 400px;
+            background-image: url("https://images.unsplash.com/photo-1560066984-138dadb4c035");
+            background-size: cover;
+            background-position: center;
+
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+        }
+
+        .hero h1 {
+            font-size: 45px;
+        }
+
+        .hero p {
+            font-size: 20px;
+        }
+
+        .hero button {
+            background-color: #8e4565;
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            font-size: 16px;
+            border-radius: 5px;
+        }
+
+        /* Services */
+
+        .services {
+            padding: 30px;
+            text-align: center;
+        }
+
+        .service-list {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            flex-wrap: wrap;
+        }
+
+        .service {
+            background-color: white;
+            width: 220px;
+            padding: 15px;
+            border-radius: 10px;
+        }
+
+        .service img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        .service h3 {
+            color: #8e4565;
+        }
+
+        /* Footer */
+
+        footer {
+            background-color: #8e4565;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <div class="navbar">
+
+        <div class="logo">GLOW BEAUTY</div>
+
+        <div>
+            <a href="#">Home</a>
+            <a href="#">Services</a>
+            <a href="#">Contact</a>
+        </div>
+
+    </div>
+
+    <div class="hero">
+
+        <h1>Welcome to Glow Beauty</h1>
+
+        <p>Enhance Your Beauty With Our Professional Services</p>
+
+        <button>Book Appointment</button>
+
+    </div>
+
+    <div class="services">
+
+        <h1>Our Services</h1>
+
+        <div class="service-list">
+
+            <div class="service">
+                <img src="https://images.unsplash.com/photo-1516975080664-ed2fc6a32937">
+                <h3>Hair Styling</h3>
+                <p>Professional hair styling services.</p>
+            </div>
+
+            <div class="service">
+                <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e">
+                <h3>Makeup</h3>
+                <p>Beautiful makeup for special occasions.</p>
+            </div>
+
+            <div class="service">
+                <img src="https://images.unsplash.com/photo-1604654894610-df63bc536371">
+                <h3>Nail Art</h3>
+                <p>Creative nail art and nail care.</p>
+            </div>
+
+        </div>
+
+    </div>
+
+    <footer>
+
+        <p>© 2026 Glow Beauty Parlour</p>
+        <p>Contact: 9876543210</p>
+
+    </footer>
+
+</body>
+</html>
