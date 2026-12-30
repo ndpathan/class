@@ -1,0 +1,161 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Netflix Homepage</title>
+
+    <style>
+
+        body {
+            margin: 0;
+            font-family: Arial;
+            background-color: black;
+            color: white;
+        }
+
+        /* Navigation Bar */
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 40px;
+        }
+
+        .logo {
+            color: red;
+            font-size: 35px;
+            font-weight: bold;
+        }
+
+        .navbar button {
+            background-color: red;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+        }
+
+        /* Hero Section */
+
+        .hero {
+            height: 450px;
+
+            background-image: linear-gradient(
+                rgba(0,0,0,0.6),
+                rgba(0,0,0,0.8)
+            ),
+            url("https://images.unsplash.com/photo-1489599849927-2ee91cede3ba");
+
+            background-size: cover;
+            background-position: center;
+
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+
+            text-align: center;
+            padding: 20px;
+        }
+
+        .hero h1 {
+            font-size: 45px;
+        }
+
+        .hero p {
+            font-size: 20px;
+        }
+
+        .hero button {
+            background-color: red;
+            color: white;
+            padding: 15px 30px;
+            border: none;
+            font-size: 18px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        /* Movies Section */
+
+        .movies {
+            padding: 30px;
+        }
+
+        .movie-list {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .movie {
+            width: 200px;
+        }
+
+        .movie img {
+            width: 100%;
+            height: 280px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        .movie h3 {
+            text-align: center;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <div class="navbar">
+
+        <div class="logo">NETFLIX</div>
+
+        <button>Sign In</button>
+
+    </div>
+
+    <div class="hero">
+
+        <h1>Unlimited Movies, TV Shows and More</h1>
+
+        <p>Watch anywhere. Cancel anytime.</p>
+
+        <button>Get Started</button>
+
+    </div>
+
+    <div class="movies">
+
+        <h2>Popular Movies</h2>
+
+        <div class="movie-list">
+
+            <div class="movie">
+                <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1">
+                <h3>Movie 1</h3>
+            </div>
+
+            <div class="movie">
+                <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728">
+                <h3>Movie 2</h3>
+            </div>
+
+            <div class="movie">
+                <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c">
+                <h3>Movie 3</h3>
+            </div>
+
+            <div class="movie">
+                <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26">
+                <h3>Movie 4</h3>
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+</html>
