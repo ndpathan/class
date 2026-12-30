@@ -1,0 +1,189 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Car Showroom</title>
+
+    <style>
+
+        body {
+            margin: 0;
+            font-family: Arial;
+            background-color: #f2f2f2;
+            color: #333;
+        }
+
+        /* Navigation Bar */
+
+        .navbar {
+            background-color: #17202a;
+            color: white;
+            padding: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 28px;
+            font-weight: bold;
+            color: orange;
+        }
+
+        .navbar a {
+            color: white;
+            text-decoration: none;
+            margin: 10px;
+        }
+
+        /* Hero Section */
+
+        .hero {
+            height: 400px;
+            background-image: linear-gradient(
+                rgba(0,0,0,0.5),
+                rgba(0,0,0,0.5)
+            ),
+            url("https://images.unsplash.com/photo-1492144534655-ae79c964c9d7");
+
+            background-size: cover;
+            background-position: center;
+
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 45px;
+        }
+
+        .hero button {
+            background-color: orange;
+            color: black;
+            padding: 15px 30px;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+        }
+
+        /* Cars Section */
+
+        .cars {
+            padding: 30px;
+            text-align: center;
+        }
+
+        .car-list {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            flex-wrap: wrap;
+        }
+
+        .car {
+            background-color: white;
+            width: 250px;
+            padding: 15px;
+            border-radius: 10px;
+        }
+
+        .car img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        .car h3 {
+            color: #17202a;
+        }
+
+        .car button {
+            background-color: #17202a;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+        }
+
+        /* Footer */
+
+        footer {
+            background-color: #17202a;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <div class="navbar">
+
+        <div class="logo">AUTO WORLD</div>
+
+        <div>
+            <a href="#">Home</a>
+            <a href="#">Cars</a>
+            <a href="#">About</a>
+            <a href="#">Contact</a>
+        </div>
+
+    </div>
+
+    <div class="hero">
+
+        <h1>Find Your Dream Car</h1>
+
+        <p>Explore Our Latest Collection of Cars</p>
+
+        <button>Explore Cars</button>
+
+    </div>
+
+    <div class="cars">
+
+        <h1>Our Popular Cars</h1>
+
+        <div class="car-list">
+
+            <div class="car">
+                <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70">
+                <h3>Porsche 911</h3>
+                <p>Luxury Sports Car</p>
+                <button>View Details</button>
+            </div>
+
+            <div class="car">
+                <img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d">
+                <h3>Chevrolet</h3>
+                <p>Premium Performance</p>
+                <button>View Details</button>
+            </div>
+
+            <div class="car">
+                <img src="https://images.unsplash.com/photo-1494976388531-d1058494cdd8">
+                <h3>Ford Mustang</h3>
+                <p>Powerful Sports Car</p>
+                <button>View Details</button>
+            </div>
+
+        </div>
+
+    </div>
+
+    <footer>
+
+        <p>© 2026 Auto World Showroom</p>
+        <p>Contact: 9876543210</p>
+
+    </footer>
+
+</body>
+</html>
